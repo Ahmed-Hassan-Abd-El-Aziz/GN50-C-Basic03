@@ -129,6 +129,14 @@ internal class Program
             Console.WriteLine($"pages {pages} -> {sizeLabel}");
         }
         #endregion
+        #region Question 12
+        // Given string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };, use
+        // a for loop to print each book with its position number, like 1. Clean Code.
+        {
+            for (int i = 0; i < Books.Length; i++)
+                Console.WriteLine($"{i + 1}. {Books[i]}");
+        }
+        #endregion
 
 
 
