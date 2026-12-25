@@ -159,6 +159,13 @@ internal class Program
             } while (count < 3);
         }
         #endregion
+        #region Question 15
+        // Using the same books array, use a foreach loop to print every book title.
+        {
+            foreach (string book in Books)
+                Console.WriteLine(book);
+        }
+        #endregion
 
 
 
