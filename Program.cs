@@ -66,6 +66,15 @@ internal class Program
         }
         #endregion
 
+        #region Question 6
+        // Build the same sentence as above, but using string interpolation ($"...").
+        {
+            string title = "Clean Code";
+            int pages = 464;
+            Console.WriteLine($"Book: {title}, Pages: {pages}");
+        }
+        #endregion
+
 
     }
 }
