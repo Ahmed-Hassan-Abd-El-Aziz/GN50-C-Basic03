@@ -148,6 +148,17 @@ internal class Program
             }
         }
         #endregion
+        #region Question 14
+        // Write a do-while loop that prints "Checking book..." exactly 3 times.
+        {
+            int count = 0;
+            do
+            {
+                Console.WriteLine("Checking book...");
+                count++;
+            } while (count < 3);
+        }
+        #endregion
 
 
 
