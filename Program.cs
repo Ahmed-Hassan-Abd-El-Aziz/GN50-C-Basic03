@@ -41,6 +41,17 @@ internal class Program
             Console.WriteLine(sb.ToString());
         }
         #endregion
+        #region Question 4
+        // Using the StringBuilder from the question above, use Replace() to change "Book List" into
+        // "Library". Print the result.
+        {
+            var sb = new StringBuilder();
+            sb.Append("Book List");
+            sb.Append(" - Updated");
+            sb.Replace("Book List", "Library");
+            Console.WriteLine(sb.ToString());
+        }
+        #endregion
 
 
 
