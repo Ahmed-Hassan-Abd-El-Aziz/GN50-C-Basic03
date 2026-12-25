@@ -149,6 +149,18 @@ internal class Program
         }
         #endregion
 
+        #region Question 13
+        // Using the same books array, use a while loop to print every book title.
+        {
+            int i = 0;
+            while (i < Books.Length)
+            {
+                Console.WriteLine(Books[i]);
+                i++;
+            }
+        }
+        #endregion
+
 
     }
 }
