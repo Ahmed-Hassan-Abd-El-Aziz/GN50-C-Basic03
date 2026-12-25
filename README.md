@@ -1,5 +1,13 @@
 # GN50-C#Basic03
 
+## Source
+
+Session 03 Assignment (course Drive)
+
+## What this assignment covers
+
+Eighteen questions on strings and control flow: immutability of string, string interning with ReferenceEquals, StringBuilder Append and Replace, the same sentence built with +, interpolation and string.Format, if/else, logical AND, switch, the ternary operator, for, while, do-while and foreach loops, break, continue, and an early return.
+
 **The answers are on the `Assignment` branch.** `main` holds the project scaffolding only;
 the pull request from `Assignment` into `Dev` is where the review happens.
 
