@@ -179,6 +179,18 @@ internal class Program
             Console.WriteLine("(loop stopped at Refactoring)");
         }
         #endregion
+        #region Question 17
+        // Using the same books array, print every title except "The Pragmatic Programmer" (skip it
+        // with continue, don't stop the loop).
+        {
+            foreach (string book in Books)
+            {
+                if (book == "The Pragmatic Programmer")
+                    continue;
+                Console.WriteLine(book);
+            }
+        }
+        #endregion
 
 
 
