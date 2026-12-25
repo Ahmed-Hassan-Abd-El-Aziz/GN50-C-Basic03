@@ -56,6 +56,16 @@ internal class Program
         }
         #endregion
 
+        #region Question 5
+        // Given string title = "Clean Code"; and int pages = 464;, build the sentence "Book: Clean
+        // Code, Pages: 464" using the + operator.
+        {
+            string title = "Clean Code";
+            int pages = 464;
+            Console.WriteLine("Book: " + title + ", Pages: " + pages);
+        }
+        #endregion
+
 
     }
 }
