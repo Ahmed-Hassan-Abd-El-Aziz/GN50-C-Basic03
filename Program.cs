@@ -23,6 +23,16 @@ internal class Program
         }
         #endregion
 
+        #region Question 2
+        // Declare two separate string variables, both set to the literal "Clean Code". Use
+        // ReferenceEquals() to check if they point to the same object in memory.
+        {
+            string a = "Clean Code";
+            string b = "Clean Code";
+            Console.WriteLine($"ReferenceEquals(a, b) = {ReferenceEquals(a, b)} (string interning)");
+        }
+        #endregion
+
 
     }
 }
